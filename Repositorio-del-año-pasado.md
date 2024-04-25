@@ -1,0 +1,1 @@
+# Bienvenidos al repositorio del segundo año de la carrera TSDWAD del ISPC aquí esta el [link](https://github.com/Looser3058/Team_Rocket_2.0) a nuestro repositorio anterior
