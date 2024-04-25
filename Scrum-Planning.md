@@ -1,0 +1,3 @@
+En el Dia 22/04/2024 se realizo el Primer Scrum Planning donde se planteo todad las pautas a realizar en el Sprint 0, teniendo como objetivo poder consolidar las tareas a realizar para logar organizar el comienzo del proyecto.
+se planteo Crear el Project Kanban, realizar las historia de usuario (subir dos por cada participante del proyecto) asignarlas a los participantes y a su respectivo mileston, que tambien fueron creados. se subio la documentacion IEE 830, del proyecto del año pasado para realizar las modificaciones pertinentes de este año.
+![](https://web.whatsapp.com/9615ef2e-888f-49ac-94b2-a69fd120ccea)
