@@ -6,7 +6,6 @@
 ### Lautaro Palacio
 ### Luciano Arevalo 
 ### Lorena Agüero 
-### Rocio Dutto
 ### Jon Arias
 ### Claudio Nicolas Audicio
 ### Dalila Macarena Palomeque
