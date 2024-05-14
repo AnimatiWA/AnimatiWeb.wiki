@@ -8,32 +8,22 @@ En el mismo participaron todos los integrantes, exceptuando a Lorena Soledad Ag�
 
 Título: Reunión de Planificación de Sprint
 
-Fecha y Hora: 10 de mayo de 2024, 9:00 AM
+Fecha: 10/05/2024
 
 Participantes:
 
-Product Owner (PO): María
-Scrum Master: Juan
-Equipo de Desarrollo: Carlos, Laura, Andrés, Sofía, y Diego
+Scrum Master: Luciana Ferace.
+Equipo de Desarrollo: Nicolas Audicio, Luciano Arévalo, Dalila Palomeque, Jon Arias, Gabriel De Nieto, Juan Jose Salinas 
 Objetivo: Preparar y planificar las tareas para el próximo sprint.
 
-Agenda:
-
 Revisión del Backlog:
-María presenta los elementos del Product Backlog.
-El equipo discute y prioriza los ítems según su valor y complejidad.
+
 Estimación de Historias de Usuario:
 Seleccionamos las historias de usuario para el próximo sprint.
-El equipo estima el esfuerzo necesario para completar cada historia usando puntos de historia.
-Definición del Sprint Goal:
-María comparte la visión general del sprint.
-El equipo acuerda un objetivo específico para el sprint.
-Planificación de Tareas:
 El equipo divide las historias en tareas concretas.
 Asignamos tareas a los miembros del equipo según sus habilidades y disponibilidad.
-Estimación de Tiempo:
 Estimamos el tiempo necesario para cada tarea.
-Usamos la técnica de Planning Poker para llegar a consensos.
+
 Compromiso del Equipo:
 Confirmamos que las tareas son alcanzables dentro del sprint.
 El equipo se compromete a completarlas.
