@@ -12,7 +12,7 @@ https://github.com/Looser3058/Team_Rocket_2.0
 
 https://github.com/AnimatiWeb
 #
-[Integrantes del Proyecto](#)
+[Integrantes del Proyecto](https://github.com/AnimatiWeb/AnimatiWeb/wiki/INTEGRANTES)
 
 [Documentación IEEE-830](#)
 
