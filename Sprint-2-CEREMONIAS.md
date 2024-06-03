@@ -35,7 +35,7 @@
 
 #### Mediante una videollamada se llevó a cabo una reunión dónde se realizó: 
 
-# Revisión y Definición de Mejoras para Animati Web.
+#### Revisión y Definición de Mejoras para Animati Web.
 * Nos reunimos con el equipo para hacer una revisión de Animati Web y determinar qué cambios y mejoras podemos implementar.
 * Definimos cuáles son los cambios que queremos realizar y armamos una lista de tareas para organizarnos con el trabajo.
 * Asignamos tareas específicas a cada miembro del equipo.
