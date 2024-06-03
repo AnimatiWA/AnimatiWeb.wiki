@@ -11,26 +11,26 @@ Asigna y distribuye issues a cada miembro del equipo:
 Logra documentar el proyecto mediante en IEEE 830 para el cliente: más requerimientos.
 Utiliza kanban (Product Backlog, ToDo, In process, Finished).
 
-# Daily meetings Sprint 0 :thought_ballon:
+## Daily meetings Sprint 0:
 
-## **22/04/2024**
+### **22/04/2024**
 
-### Se realizó el Primer Scrum Planning donde se planteo todas las pautas a realizar en el Sprint 0, teniendo como objetivo poder consolidar las tareas a realizar para logar organizar el comienzo del proyecto. se planteó Crear el Project Kanban, realizar las historia de usuario (subir dos por cada participante del proyecto) asignarlas a los participantes y a su respectivo mileston, que también fueron creados. se subió la documentacion IEE 830, del proyecto del año pasado para realizar las modificaciones pertinentes de este año.
+#### Se realizó el Primer Scrum Planning donde se planteo todas las pautas a realizar en el Sprint 0, teniendo como objetivo poder consolidar las tareas a realizar para logar organizar el comienzo del proyecto. se planteó Crear el Project Kanban, realizar las historia de usuario (subir dos por cada participante del proyecto) asignarlas a los participantes y a su respectivo mileston, que también fueron creados. se subió la documentacion IEE 830, del proyecto del año pasado para realizar las modificaciones pertinentes de este año.
 
 En el mismo participaron todos los integrantes, exceptuando a Lorena Soledad AgÜero y Rocio Dutto.
 
-## **23/04/2024**
+### **23/04/2024**
 
-### Se organizó mediante chat grupal una reunión para el dia 24/04.
+#### Se organizó mediante chat grupal una reunión para el dia 24/04.
 
-## **24/04/2024**
+### **24/04/2024**
 
-### Mediante una videollamada se llevó a cabo una reunión para organizar las issues e historias de usuarios.
+#### Mediante una videollamada se llevó a cabo una reunión para organizar las issues e historias de usuarios.
 
-## **25/04/2024**
+### **25/04/2024**
 
-### Se terminó de organizar la wiki del repositorio y la documentación.
+#### Se terminó de organizar la wiki del repositorio y la documentación.
 
-## **26/04/2024**
+### **26/04/2024**
 
-### Se organizaron y cargaron las issues e historias de usuario, asegurándose la participación de cada integrante del grupo.
+#### Se organizaron y cargaron las issues e historias de usuario, asegurándose la participación de cada integrante del grupo.
