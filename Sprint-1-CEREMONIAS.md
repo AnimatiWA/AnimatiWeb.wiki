@@ -1,16 +1,15 @@
 ## SPRINT 1 - 29/04 to 13/05
 
-### Rubricas:
+### Rubricas
 
-#### Logra crear una aplicación web SPA a partir de la maqueta definida en el Módulo FullStack.
+- Lograr crear una aplicación web SPA a partir de la maqueta definida en el Módulo FullStack.
+- Lograr crear componentes para las distintas vistas de la aplicación.  
+- Lograr crear el sistema de rutas para permitir la navegación.
+- Lograr crear los formularios reactivos.
+- (opcional) Lograr implementar el enlace de datos (data binding) entre los componentes (*.component.ts) y los templates (*.component.html)
+- (opcional) Lograr implementar servicios que provean de datos a los componentes.
 
-- Logra crear componentes para las distintas vistas de la aplicación.  
-- Logra crear el sistema de rutas para permitir la navegación.
-- Logra crear los formularios reactivos.
-- (opcional) Logra implementar el enlace de datos (data binding) entre los componentes (*.component.ts) y los templates (*.component.html)
-- (opcional) Logra implementar servicios que provean de datos a los componentes.
-
-#### En relación al Backend:
+### En relación al Backend:
 - Logra actualizar el modelo conceptual (DER) y el modelo lógico de datos a utilizar.
 - Logra crear  los modelos de datos usando Python y  Django.
 - Logra vincular los modelos al Admin de Django, para poder realizar un CRUD.
@@ -29,21 +28,21 @@
 
 ## Reunión de Planificación de Sprint
 
-### Fecha: 10/05/2024
+Fecha: 10/05/2024
 
-### Participantes:
+Participantes:
 
 Scrum Master: Luciana Ferace.
 Equipo de Desarrollo: Nicolas Audicio, Luciano Arévalo, Dalila Palomeque, Jon Arias, Gabriel De Nieto, Juan Jose Salinas 
 Objetivo: Preparar y planificar las tareas para el próximo sprint.
 
-### Estimación de Historias de Usuario:
+Estimación de Historias de Usuario:
 Seleccionamos las historias de usuario para el próximo sprint.
 El equipo divide las historias en tareas concretas.
 Asignamos tareas a los miembros del equipo según sus habilidades y disponibilidad.
 Estimamos el tiempo necesario para cada tarea.
 
-### Compromiso del Equipo:
+Compromiso del Equipo:
 Confirmamos que las tareas son alcanzables dentro del sprint.
 El equipo se compromete a completarlas.
 Resultado: Al final de la reunión, tenemos un Sprint Backlog con tareas asignadas y estimaciones de tiempo. Estamos listos para comenzar el próximo sprint.
