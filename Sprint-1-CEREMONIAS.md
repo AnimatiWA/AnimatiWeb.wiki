@@ -48,3 +48,12 @@ Compromiso del Equipo:
 Confirmamos que las tareas son alcanzables dentro del sprint.
 El equipo se compromete a completarlas.
 Resultado: Al final de la reunión, tenemos un Sprint Backlog con tareas asignadas y estimaciones de tiempo. Estamos listos para comenzar el próximo sprint.
+
+### 13/05/2024
+
+Reunión para poder visualizar las tareas comenzadas, en proceso y terminadas. Frente a consultas referidas a temas en particular se solucionaron en la reunión y quedaron otras por ver. 
+
+Compromiso del Equipo:
+Confirmación de las tareas realizadas.
+
+Resultado: Al final de la reunión, tenemos se marcaron las tareas según su clasificación y se dispusieron nuevas.
