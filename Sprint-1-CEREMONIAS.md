@@ -9,7 +9,7 @@
 - (opcional) Lograr implementar el enlace de datos (data binding) entre los componentes (*.component.ts) y los templates (*.component.html)
 - (opcional) Lograr implementar servicios que provean de datos a los componentes.
 
-### En relación al Backend:
+En relación al Backend:
 - Logra actualizar el modelo conceptual (DER) y el modelo lógico de datos a utilizar.
 - Logra crear  los modelos de datos usando Python y  Django.
 - Logra vincular los modelos al Admin de Django, para poder realizar un CRUD.
@@ -17,7 +17,7 @@
 - Logra configurar la conexión al motor de base de datos a usar.
 - Logra informar las credenciales de acceso del superusuario.
 
-### En relación a la Gestión de Proyecto:
+En relación a la Gestión de Proyecto:
 - Logra definir issues a partir de las historias de usuario o bien de las tareas correspondientes al sprint 1.
 - Logra definir un esquema de branching. 
 - Logra crear el milestone correspondiente al sprint.
@@ -26,9 +26,11 @@
 - Logra documentar las ceremonias de planning, review y retrospective.
 - Logra mantener actualizado el documento de proyecto IEEE830.
 
-## Reunión de Planificación de Sprint
+## Daily meeting Sprint 1: 
 
-Fecha: 10/05/2024
+### 10/05/2024
+
+Reunión de Planificación de Sprint
 
 Participantes:
 
