@@ -1,4 +1,4 @@
-## SPRINT 1 - 29/04 to 13/05
+## SPRINT 1 - (29/04 to 13/05)
 
 ### Rubricas
 
