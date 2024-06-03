@@ -11,6 +11,8 @@ Asigna y distribuye issues a cada miembro del equipo:
 Logra documentar el proyecto mediante en IEEE 830 para el cliente: más requerimientos.
 Utiliza kanban (Product Backlog, ToDo, In process, Finished).
 
+# Daily meetings Sprint 0 :thought_ballon:
+
 ## **22/04/2024**
 
 ### Se realizó el Primer Scrum Planning donde se planteo todas las pautas a realizar en el Sprint 0, teniendo como objetivo poder consolidar las tareas a realizar para logar organizar el comienzo del proyecto. se planteó Crear el Project Kanban, realizar las historia de usuario (subir dos por cada participante del proyecto) asignarlas a los participantes y a su respectivo mileston, que también fueron creados. se subió la documentacion IEE 830, del proyecto del año pasado para realizar las modificaciones pertinentes de este año.
