@@ -16,8 +16,8 @@ https://github.com/AnimatiWeb
 
 [Documentación IEEE-830](https://docs.google.com/document/d/1FV6D7Vm7hIjZQVstGaMCDCtSNev864fEUNXI_AZy6M8/edit)
 
-[SPRINT 0](https://github.com/AnimatiWeb/AnimatiWeb/wiki/SPRINT-0)
+[SPRINT 0](https://github.com/AnimatiWeb/AnimatiWeb/wiki/Sprint-0-CEREMONIAS)
 
-[SPRINT 1](https://github.com/AnimatiWeb/AnimatiWeb/wiki/SPRINT-1)
+[SPRINT 1](https://github.com/AnimatiWeb/AnimatiWeb/wiki/Sprint-1-CEREMONIAS)
 
-[SPRINT 2](https://github.com/AnimatiWeb/AnimatiWeb/wiki/SPRINT-2)
+[SPRINT 2](https://github.com/AnimatiWeb/AnimatiWeb/wiki/Sprint-2-CEREMONIAS)
