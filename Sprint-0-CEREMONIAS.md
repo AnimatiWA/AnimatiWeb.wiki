@@ -1,6 +1,7 @@
 ## SPRINT 0 - (19/04 to 28/04)
 
-### Rubricas:
+### Rubricas
+
 Logra conectarse al repositorio GitHub (colaboradores).
 Logra agregar Issues como Historia de Usuarios.
 Logra agregar Milestone por Sprints: Se debe agregar un hito o milestone, que engloba al sprint con fechas de inicio y final.
