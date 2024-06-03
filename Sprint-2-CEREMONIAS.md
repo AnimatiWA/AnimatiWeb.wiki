@@ -28,3 +28,17 @@
 - Logra mantener actualizado el documento de proyecto IEEE830.
 - Logra documentar el proyecto mediante el archivo readme.
 - Logra realizar el release.
+
+## Daily meeting Sprint 2
+
+### **22/05/2024**
+
+#### Mediante una videollamada se llevó a cabo una reunión para organizar los pasos a seguir, definir las issues e historias de usuario. Se planteó las tareas que quedaron en proceso del Sprint 1.
+
+### **28/05/2024**
+
+#### Se organiza mediante el chat grupal una reunión para el día 29/05.
+
+### **29/05/2024**
+
+#### Mediante una videollamada se llevó a cabo una reunión para visualizar que tarea estaban comenzadas, en proceso y terminadas. Se planteo la dificultad que presentaban ciertas tareas y se diagramó la forma de poder solucionarlo. 
