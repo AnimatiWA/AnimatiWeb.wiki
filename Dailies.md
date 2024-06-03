@@ -20,7 +20,7 @@
 
 ## **28/05/2024**
 
-### Se organiza mediante el chay grupal una reunión para el día 29/05.
+### Se organiza mediante el chat grupal una reunión para el día 29/05.
 
 ## **29/05/2024**
 
