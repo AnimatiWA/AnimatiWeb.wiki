@@ -48,8 +48,8 @@ Revisión y Definición de Mejoras para Animati Web.
 
 ### **28/05/2024**
 
-#### Se organiza mediante el chat grupal una reunión para el día 29/05.
+Se organiza mediante el chat grupal una reunión para el día 29/05.
 
 ### **29/05/2024**
 
-#### Mediante una videollamada se llevó a cabo una reunión para visualizar que tarea estaban comenzadas, en proceso y terminadas. Se planteo la dificultad que presentaban ciertas tareas y se diagramó la forma de poder solucionarlo. 
+Mediante una videollamada se llevó a cabo una reunión para visualizar que tarea estaban comenzadas, en proceso y terminadas. Se planteo la dificultad que presentaban ciertas tareas y se diagramó la forma de poder solucionarlo. 
