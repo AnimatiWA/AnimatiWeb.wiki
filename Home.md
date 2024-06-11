@@ -14,7 +14,7 @@ https://github.com/AnimatiWeb
 #
 [Integrantes del Proyecto](https://github.com/AnimatiWeb/AnimatiWeb/wiki/INTEGRANTES)
 
-[Documentación IEEE-830](https://docs.google.com/document/d/1FV6D7Vm7hIjZQVstGaMCDCtSNev864fEUNXI_AZy6M8/edit)
+[Documentación IEEE-830](https://github.com/AnimatiWeb/AnimatiWeb/blob/main/DOCUMENTACION/IEEE-830ANIMATI.docx)
 
 [SPRINT 0](https://github.com/AnimatiWeb/AnimatiWeb/wiki/Sprint-0-CEREMONIAS)
 
