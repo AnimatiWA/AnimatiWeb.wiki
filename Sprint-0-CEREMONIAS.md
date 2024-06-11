@@ -12,6 +12,12 @@ Asigna y distribuye issues a cada miembro del equipo:
 Logra documentar el proyecto mediante en IEEE 830 para el cliente: más requerimientos.
 Utiliza kanban (Product Backlog, ToDo, In process, Finished).
 
+### Resumen de reunión
+Se asignaron las tareas correspondientes a cada integrante, además de que se debatieron diferentes formas de completar los objetivos planteados.
+
+### Retrospectiva
+Se habló sobre los puntos fuertes de cada persona en el grupo para organizar el siguiente sprint.
+
 ## Daily meetings Sprint 0:
 
 ### **22/04/2024**
