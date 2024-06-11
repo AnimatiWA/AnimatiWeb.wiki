@@ -26,6 +26,12 @@ En relación a la Gestión de Proyecto:
 - Logra documentar las ceremonias de planning, review y retrospective.
 - Logra mantener actualizado el documento de proyecto IEEE830.
 
+### Resumen de reunión
+Se asignaron las tareas a cada miembro del grupo y se despejaron dudas sobre el proceder del sprint.
+
+### Retrospectiva
+Se llevó a cabo una lectura de la devolución del Sprint hecha por los profesores.
+
 ## Daily meeting Sprint 1: 
 
 ### 10/05/2024
