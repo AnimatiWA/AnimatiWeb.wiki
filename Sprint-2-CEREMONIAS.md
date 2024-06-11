@@ -29,6 +29,12 @@ En relación a la Gestión de Proyecto:
 - Logra documentar el proyecto mediante el archivo readme.
 - Logra realizar el release.
 
+### Resumen de reunión
+Se asignaron tareas, tanto de corrección como para lograr los objetivos planteados en el Sprint.
+
+### Retrospective
+Se llevarán a cabo las correcciones pertinentes para la defensa oral del proyecto.
+
 ## Daily meetings Sprint 2
 
 ### **22/05/2024**
